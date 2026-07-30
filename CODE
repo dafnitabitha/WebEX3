@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Personal Profile</title>
+
+<style>
+body{
+    margin:0;
+    font-family:Arial, sans-serif;
+    background-color:#f4f4f4;
+}
+
+/* Header */
+header{
+    background-color:skyblue;
+    text-align:center;
+    padding:20px;
+}
+
+.profile{
+    width:120px;
+    height:120px;
+    background-color:white;
+    color:navy;
+    border-radius:50%;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-size:50px;
+    font-weight:bold;
+    margin:auto;
+}
+
+header h1{
+    color:navy;
+    margin-top:15px;
+}
+
+header p{
+    font-size:18px;
+}
+
+/* Navigation */
+nav{
+    background-color:#333;
+    padding:12px;
+    text-align:center;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:20px;
+    font-size:18px;
+}
+
+nav a:hover{
+    color:yellow;
+}
+
+/* Section */
+section{
+    background:white;
+    margin:20px;
+    padding:20px;
+    border-radius:10px;
+}
+
+h2{
+    text-align:center;
+    color:darkblue;
+}
+
+/* Technology Cards */
+.cards{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+}
+
+.card{
+    width:220px;
+    border:1px solid gray;
+    border-radius:10px;
+    margin:10px;
+    padding:15px;
+    text-align:center;
+    background:white;
+}
+
+.card img{
+    width:100px;
+    height:100px;
+}
+
+.card h3{
+    color:green;
+}
+
+/* Footer */
+footer{
+    background:#333;
+    color:white;
+    text-align:center;
+    padding:15px;
+}
+</style>
+
+</head>
+
+<body>
+
+<!-- Header -->
+
+<header>
+
+<div class="profile">D</div>
+
+<h1>S. Dafni Tabitha</h1>
+
+<p>Computer Science Engineering Student</p>
+
+</header>
+
+<!-- Navigation -->
+
+<nav>
+
+<a href="#personal">Personal</a>
+<a href="#technology">Technology</a>
+<a href="#family">Family</a>
+<a href="#contact">Contact</a>
+
+</nav>
+
+<!-- Personal Section -->
+
+<section id="personal">
+
+<h2>Personal Information</h2>
+
+<p align="center">
+Hello! I am <b>S. Dafni Tabitha</b>, a Computer Science Engineering student at
+Karunya Institute of Technology and Sciences.
+I enjoy learning HTML, CSS, JavaScript, Python and Java.
+</p>
+
+</section>
+
+<!-- Technology Section -->
+
+<section id="technology">
+
+<h2>Technologies</h2>
+
+<div class="cards">
+
+<div class="card">
+<img src="https://cdn-icons-png.flaticon.com/512/732/732212.png">
+<h3>HTML5</h3>
+<p>HTML is used to create the structure of web pages.</p>
+</div>
+
+<div class="card">
+<img src="https://cdn-icons-png.flaticon.com/512/732/732190.png">
+<h3>CSS3</h3>
+<p>CSS is used to style web pages.</p>
+</div>
+
+<div class="card">
+<img src="https://cdn-icons-png.flaticon.com/512/5968/5968292.png">
+<h3>JavaScript</h3>
+<p>JavaScript makes web pages interactive.</p>
+</div>
+
+<div class="card">
+<img src="https://cdn-icons-png.flaticon.com/512/5968/5968332.png">
+<h3>PHP</h3>
+<p>PHP is a server-side scripting language.</p>
+</div>
+
+</div>
+
+</section>
+
+<!-- Family Section -->
+
+<section id="family">
+
+<h2>My Family</h2>
+
+<div class="cards">
+
+<div class="card">
+<img src="https://cdn-icons-png.flaticon.com/512/4140/4140048.png">
+<h3>Father</h3>
+<p>Stephen Danie</p>
+</div>
+
+<div class="card">
+<img src="https://cdn-icons-png.flaticon.com/512/4140/4140051.png">
+<h3>Mother</h3>
+<p>Selvi</p>
+</div>
+
+<div class="card">
+<img src="https://cdn-icons-png.flaticon.com/512/4140/4140047.png">
+<h3>Sibling</h3>
+<p>Keranaph Persiah</p>
+</div>
+
+</div>
+
+</section>
+
+<!-- Contact -->
+
+<section id="contact">
+
+<h2>Contact</h2>
+
+<p align="center">
+Dafni Tabitha<br>
+Karunya Institute of Technology and Sciences<br>
+</p>
+
+</section>
+
+<!-- Footer -->
+
+<footer>
+
+<p>&copy; 2026 S. Dafni Tabitha. All Rights Reserved.</p>
+
+</footer>
+
+</body>
+</html>
